@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | NhomBDH |
+| Dự án và việc AI hỗ trợ | **InternFlow (VIN-15)** — cổng hỗ trợ thực tập; AI trả lời chính sách có trích dẫn, đọc giấy tờ và giám sát rủi ro, mọi quyết định duyệt/công nhận tín chỉ qua người thật (HITL). |
+| Người dùng trực tiếp và người có quyền quyết định | Sinh viên, giảng viên, quản trị viên/phòng đào tạo dùng trực tiếp; giảng viên thẩm định, quản trị viên phê duyệt công nhận tín chỉ; giáo viên FPT quyết định dùng chính thức. |
+| Giai đoạn hiện tại | Gần production — đã có 3 service BE/FE/agent và bộ eval 66 câu; pilot 5 người dùng thật chưa chạy, URL production còn placeholder. |
+| Vấn đề cần xử lý tiếp | Chạy pilot 5 người; cải thiện nhãn từ chối (đúng 72,6%) và xử lý 3/198 lần lộ marker; dựng staging, script deploy/rollback; xác nhận tên giáo viên FPT và đầu mối IT. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
